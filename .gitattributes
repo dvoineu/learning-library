@@ -1,0 +1,9 @@
+* text=auto
+*.md text
+*.yml text
+*.yaml text
+*.pdf binary
+*.epub binary
+*.mobi binary
+*.azw3 binary
+

@@ -1,0 +1,29 @@
+title: "Fundamentals of Software Architecture"
+subtitle: "A Modern Engineering Approach"
+authors:
+  - "Mark Richards"
+  - "Neal Ford"
+edition: "2nd"
+year: 2025
+publisher: "O'Reilly Media"
+isbn: "978-1-098-17551-1"
+domain: "software-architecture"
+status: in-progress
+source:
+  local_path: "_sources/software-architecture/fundamentals-of-software-architecture-2e/Richards M., Ford N. - Fundamentals of Software Architecture - 2025.pdf"
+  tracked_in_git: false
+  notes: "Copyrighted source file. Keep local; do not commit."
+study:
+  start_date: "2026-05-12"
+  target_completion_date: ""
+  pace: "6-8 hours/week"
+  goal: "Practice-oriented architecture learning: trade-offs, ADRs, risks, diagrams, and architecture recommendations."
+  primary_artifacts:
+    - "case study"
+    - "glossary"
+    - "style matrix"
+    - "risk matrix"
+    - "ADRs"
+    - "diagrams"
+    - "final architecture review"
+

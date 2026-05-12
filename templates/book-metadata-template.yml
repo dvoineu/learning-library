@@ -1,0 +1,20 @@
+title: ""
+subtitle: ""
+authors: []
+edition: ""
+year: null
+publisher: ""
+isbn: ""
+domain: ""
+status: planned
+source:
+  local_path: ""
+  tracked_in_git: false
+  notes: "Do not commit copyrighted source files."
+study:
+  start_date: ""
+  target_completion_date: ""
+  pace: ""
+  goal: ""
+  primary_artifacts: []
+

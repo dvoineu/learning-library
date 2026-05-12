@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Local copyrighted or licensed source materials
+_sources/
+*.pdf
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.djvu
+
+# Extracted full-text dumps should not be committed
+*.ocr.txt
+*.fulltext.txt
+extracted-text/
+
+# Local caches and generated scratch files
+.cache/
+.tmp/
+tmp/
+*.log
+
