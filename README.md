@@ -69,3 +69,6 @@ Book source files live locally in `_sources/`, which is ignored by git.
 5. Commit only notes, plans, and metadata.
 6. Run `git status --ignored` before committing to verify source files are ignored.
 
+## Remote Setup
+
+See `docs/remote-setup.md`.
